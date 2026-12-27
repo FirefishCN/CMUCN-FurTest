@@ -18,6 +18,9 @@
   components:
   - type: Item
     size: Huge
+    storedSprite:
+      sprite: CMU14/Weapons/Guns/USCM/ATGM/atgm_mount.rsi
+      state: folded
   - type: Sprite
     sprite: CMU14/Weapons/Guns/USCM/ATGM/atgm_mount.rsi
     state: folded
